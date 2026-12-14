@@ -16,9 +16,10 @@ html {
 
 .navbar-ul {
     display: flex;
-    height: 60px;
+    height: 70px;
     justify-content: center;
     align-items: center;
+    gap: 20px;
 }
 
 .navbar-li {
